@@ -1,0 +1,15 @@
+Here is the info for the 2C4R PCB.
+
+The "2C4R project files.zip" folder combines the Cascade Radar PCB from Texas Instruments with the AU25P FPGA PCB.
+I have updated all the designators for the Cascade Radar PCB and put both PCBs into the same PcbDoc file. 
+The PcbDoc needs to be updated with the schematic changes.
+We want to keep the Cascade Radar section as close as possible to its existing layout. Same for the RF routing and antenna.
+The images show my idea for placement for the 2 cameras, the FPGA, the SFP connectors, and the barrel connector.
+I think this will work because the board-to-board connectors will be removed once the updates are imported into the layout. 
+The LVDS routing is not used in this design so that will also make room on L2.
+The stackup is 8 layers right now. We can make it 12 layers if needed and this will allow for more room for routing.
+If you want to do this please let me know and I can give you an approved stackup.
+The camera portion of the layout can be copied from the BFI-2C1R-Rev2-Final_1226.zip project.
+I think the designators in the camera schematic sheets should match the camera portions of the 2C1R PCB.
+In Power-2.SchDoc, there was some updates needed to the U17 power regulator circuit.
+I have applied the updates, the designators need to be updated for 3 components in this circuit.
